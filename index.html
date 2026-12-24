@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SATHNINDU PASSENGER SERVICE |KIRIIBBANARA 493 MATARA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <!--
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="lang-switcher" aria-label="Language Switcher">
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="si">සිංහල</button>
+        <button class="lang-btn" data-lang="ta">தமிழ்</button>
+      </div>
+    </div>
+  </div>
+  -->
+  <!-- Header & Dual-Image Logo -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <div class="logo-swap" title="Sathnindu Passenger Service Logo">
+          <img src="1000993861.jpg" alt="Sathnindu Logo 1" class="active" />
+          <img src="1000993860.jpg" alt="Sathnindu Logo 2" />
+        </div>
+        <div class="brand-text">
+          <h1>SATHNINDU PASSENGER SERVICE</h1>
+          <span data-i18n="brandSub">SAFE , PUNCTUAL &amp; COMFORTABLE TRAVAL</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navMenu">
+        <ul>
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#amenities" data-i18n="navAmenities">Services</a></li>
+          <li><a href="#booking" data-i18n="navBooking">Book Seats</a></li>
+          <li><a href="#timetable" data-i18n="navTimetable">Timetable</a></li>
+          <li><a href="#route" data-i18n="navRoute">41 Stops</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Slideshow (4 Images) -->
+  <section class="hero" id="home">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('1000993862.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('1000993861.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('1000993851.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('1000993850.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="route-badge">
+        <i class="fas fa-bus"></i> <span data-i18n="heroBadge">ND-1677•Normal Root Service</span>
+      </div>
+      <div class="route-badge">
+        <i class="fas fa-bus"></i> <span data-i18n="heroBadge">NE 2431•Special Hires Service</span>
+      </div>
+      <h2 data-i18n="heroTitle">Safe, Punctual &amp; Comfortable Travel</h2>
+      <p data-i18n="heroDesc">Daily express-style booking, parcel transport, and special hires connecting Kiriibbanara, Sooriyawewa, Angunakolapelessa, Tangalle, Dikwella, and Matara.</p>
+    </div>
+
+    <div class="slide-controls">
+      <button type="button" class="slide-btn" id="prevSlide" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+      <div class="slide-dots" id="slideDots"></div>
+      <button type="button" class="slide-btn" id="nextSlide" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <form class="search-widget" id="quickSearchForm">
+      <div class="sw-field">
+        <label data-i18n="fromLabel">From</label>
+        <select id="fromStop"></select>
+      </div>
+      <div class="sw-field">
+        <label data-i18n="toLabel">To</label>
+        <select id="toStop"></select>
+      </div>
+      <div class="sw-field">
+        <label data-i18n="dateLabel">Travel Date</label>
+        <input type="date" id="travelDate" required />
+      </div>
+      <div class="sw-field">
+        <label data-i18n="serviceLabel">Service</label>
+        <select id="serviceType">
+          <option value="Passenger Seat">Passenger Seat</option>
+          <option value="Parcel Transport">Parcel Transport</option>
+          <option value="Special Hire">Special Hire</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-accent" data-i18n="searchBtn"><i class="fas fa-search"></i> Search Seats</button>
+    </form>
+  </section>
+
+  <!-- Quick Highlights -->
+  <div class="stats">
+    <div class="stats-grid">
+      <div class="stat"><h3>493</h3><p data-i18n="statRoute">Official Bus Route</p></div>
+      <div class="stat"><h3>41 Stops</h3><p data-i18n="statStops">Bogaha Junction to Matara</p></div>
+      <div class="stat"><h3>WP ND-1677</h3><p data-i18n="statFleet">Ashok Leyland Fleet</p></div>
+      <div class="stat"><h3>1955</h3><p data-i18n="statHotline">NTC Hotline</p></div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="amenities">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="servicesTitle">Services &amp; Facilities</h2>
+        <p data-i18n="servicesSub">Modern passenger conveniences inspired by leading express operators.</p>
+      </div>
+      <div class="features-grid">
+        <div class="card"><div class="card-icon"><i class="fas fa-ticket-alt"></i></div><h3 data-i18n="feat1Title">Online Seat Selection</h3><p data-i18n="feat1Desc">Choose your preferred seat directly from our interactive seating layout.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-box-open"></i></div><h3 data-i18n="feat2Title">Parcel Delivery</h3><p data-i18n="feat2Desc">Fast, reliable parcel transport across all major towns on Route 493.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-shield-alt"></i></div><h3 data-i18n="feat3Title">Safe &amp; Punctual</h3><p data-i18n="feat3Desc">Experienced drivers and well-maintained Ashok Leyland coach departing on time.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-shuttle-van"></i></div><h3 data-i18n="feat4Title">Special Hire</h3><p data-i18n="feat4Desc">Available for trips, weddings, pilgrimages, and corporate group travel.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Seat Selection -->
+  <section id="booking" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="bookingTitle">Interactive Seat Reservation</h2>
+        <p data-i18n="bookingSub">Select your seats below to calculate the estimated fare and submit a booking request.</p>
+      </div>
+      <div class="booking-layout">
+        <div class="bus-layout-card">
+          <div class="seat-legend">
+            <div class="legend-item"><span class="legend-box" style="background:#fff;"></span> <span data-i18n="seatAvail">Available</span></div>
+            <div class="legend-item"><span class="legend-box" style="background:#0284c7;"></span> <span data-i18n="seatSel">Selected</span></div>
+            <div class="legend-item"><span class="legend-box" style="background:#e2e8f0;"></span> <span data-i18n="seatBooked">Booked</span></div>
+          </div>
+          <div class="seat-grid-wrapper">
+            <div class="driver-row"><i class="fas fa-dharmachakra"></i> Driver</div>
+            <div class="seat-grid" id="seatGrid"></div>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h3 data-i18n="summaryTitle">Booking Summary</h3>
+          <div class="summary-row"><span data-i18n="sumRoute">Route:</span><strong id="sumRouteVal">Kiriibbanara → Matara</strong></div>
+          <div class="summary-row"><span data-i18n="sumDate">Date:</span><strong id="sumDateVal">-</strong></div>
+          <div class="summary-row"><span data-i18n="sumSeats">Selected Seats:</span><strong id="sumSeatsVal">None</strong></div>
+          <div class="summary-row summary-total"><span data-i18n="sumTotal">Est. Fare:</span><span id="sumFareVal">LKR 0</span></div>
+          <form id="bookingForm">
+            <div class="form-group"><label data-i18n="nameLabel">Full Name</label><input type="text" id="bName" required placeholder="Your Name" /></div>
+            <div class="form-group"><label data-i18n="phoneLabel">Phone Number</label><input type="tel" id="bPhone" required placeholder="07X XXX XXXX" /></div>
+            <button type="submit" class="btn btn-accent" style="width:100%; margin-top:1rem;" data-i18n="confirmBtn"><i class="fas fa-check-circle"></i> Confirm Booking Request</button>
+            <div class="feedback-msg" id="bookingMsg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timetable -->
+  <section id="timetable">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="ttTitle">Daily Timetable</h2>
+        <p data-i18n="ttSub">Scheduled departure and arrival times at major bus stops.</p>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>#</th><th data-i18n="thStop">Major Bus Stop</th><th data-i18n="thTime">Scheduled Time</th><th data-i18n="thDir">Direction</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><strong>Kiriibbanara</strong></td><td><span class="time-pill">05:15 AM</span></td><td>Towards Matara</td></tr>
+            <tr><td>2</td><td><strong>Sooriyawewa</strong></td><td><span class="time-pill">06:00 AM</span></td><td>Towards Matara</td></tr>
+            <tr><td>3</td><td><strong>Angunakolapelessa</strong></td><td><span class="time-pill">06:44 AM</span></td><td>Towards Matara</td></tr>
+            <tr><td>4</td><td><strong>Tangalle</strong></td><td><span class="time-pill">07:15 AM</span></td><td>Towards Matara</td></tr>
+            <tr><td>5</td><td><strong>Kudawella</strong></td><td><span class="time-pill">07:34 AM</span></td><td>Towards Matara</td></tr>
+            <tr><td>6</td><td><strong>Dikwella</strong></td><td><span class="time-pill">06:45 AM</span></td><td>Scheduled Stop</td></tr>
+            <tr><td>7</td><td><strong>Matara</strong></td><td><span class="time-pill">12:45 PM</span></td><td>Return / Departure</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 41 Stops -->
+  <section id="route" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="stopsTitle">Full Route (41 Stops)</h2>
+        <p data-i18n="stopsSub">Search any stop below to check whether Route 493 covers your town.</p>
+      </div>
+      <div class="search-box"><input type="text" id="stopSearch" placeholder="Search a stop (e.g., Tangalle, Ranna, Dikwella)..." /></div>
+      <div class="route-list" id="routeList"></div>
+    </div>
+  </section>
+<script src="script.js"></script>
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="contactTitle">Contact &amp; Inquiries</h2>
+        <p data-i18n="contactSub">Reach out for lost &amp; found items, parcel tracking, or feedback.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Sathnindu Passenger Service</h3>
+          <div class="contact-item"><strong data-i18n="ownerLabel">Owner</strong>Rajith Weerasingha</div>
+          <div class="contact-item"><strong data-i18n="busLabel">Bus &amp; Route</strong>WP ND-1677 (Ashok Leyland) • Route 493</div>
+          <div class="contact-item"><strong data-i18n="bookingPhoneLabel">Booking Phone</strong><a href="tel:0786621580">078 662 1580</a></div>
+          <div class="contact-item"><strong data-i18n="emailLabel">Email</strong><a href="mailto:sathnindupassenger@gmail.com">sathnindupassenger@gmail.com</a></div>
+          <div class="contact-item"><strong data-i18n="hotlineLabel">Hotline</strong>1955 (National Transport Commission)</div>
+        </div>
+        <div class="contact-form-card">
+          <form id="contactForm">
+            <div class="form-group"><label data-i18n="nameLabel">Full Name</label><input type="text" id="cName" required placeholder="Your Name" /></div>
+            <div class="form-group"><label data-i18n="phoneLabel">Phone Number</label><input type="tel" id="cPhone" required placeholder="07X XXX XXXX" /></div>
+            <div class="form-group"><label data-i18n="msgLabel">Message / Inquiry</label><textarea id="cMessage" rows="3" required placeholder="Write your message..."></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:1rem;" data-i18n="sendBtn">Send Message</button>
+            <div class="feedback-msg" id="contactMsg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a class="whatsapp-float" href="https://wa.me/94786621580" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <footer><p>&copy; <span id="year"></span> <strong>Sathnindu Passenger Service</strong> (WP ND-1677 • Rajith Weerasingha). All rights reserved.</p></footer>
+</body>
+</html>
